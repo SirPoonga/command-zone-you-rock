@@ -1,11 +1,16 @@
 # The Command Zone ?You Rock? Shout-Outs
 
-**555 verified shout-outs** across **555 episodes**.
+**560 verified shout-outs** across **560 episodes**.
 
 This page is generated from [`data/shoutouts.csv`](data/shoutouts.csv).
 
 | Shout-out | Episode | Date | Watch | Proof |
 |---|---|---|---|---|
+| Timothy Austin | #777 ? We React to Your HOTTEST Commander Takes | Nov 25, 2026 | [12:37](https://www.youtube.com/watch?v=wrrFGIEogHw&amp;t=757s) | [![Timothy Austin shout-out](screenshots/wrrFGIEogHw-757-e9c131a4.jpg)](https://www.youtube.com/watch?v=wrrFGIEogHw&amp;t=757s) |
+| Nadav Levintov | #776 ? Star Trek’s Best New Cards (In the 99) | Nov 18, 2026 | [13:48](https://www.youtube.com/watch?v=-YaBYGjGAO8&amp;t=828s) | [![Nadav Levintov shout-out](screenshots/-YaBYGjGAO8-828-5bb44008.jpg)](https://www.youtube.com/watch?v=-YaBYGjGAO8&amp;t=828s) |
+| Jodie Phillips Polich | #775 ? “Klingon Fury” Precon Upgrade Guide \| Star Trek | Nov 13, 2026 | [7:10](https://www.youtube.com/watch?v=ELhy1uBXE8Q&amp;t=430s) | [![Jodie Phillips Polich shout-out](screenshots/ELhy1uBXE8Q-430-6730bddd.jpg)](https://www.youtube.com/watch?v=ELhy1uBXE8Q&amp;t=430s) |
+| Angel Rodriguez | #773 ? “Landing Party” Precon Upgrade Guide \| Star Trek | Nov 5, 2026 | [6:47](https://www.youtube.com/watch?v=TKZmho939JA&amp;t=407s) | [![Angel Rodriguez shout-out](screenshots/TKZmho939JA-407-62421fd2.jpg)](https://www.youtube.com/watch?v=TKZmho939JA&amp;t=407s) |
+| Davidnh | #772 ? Star Trek’s Most Powerful New Commanders | Nov 3, 2026 | [14:40](https://www.youtube.com/watch?v=QKbhlIEiHZI&amp;t=880s) | [![Davidnh shout-out](screenshots/QKbhlIEiHZI-880-0fdb0990.jpg)](https://www.youtube.com/watch?v=QKbhlIEiHZI&amp;t=880s) |
 | Cristoph | #771 ? “Federation Fleet” Precon Upgrade Guide \| Star Trek | Oct 29, 2026 | [6:23](https://www.youtube.com/watch?v=rEf0ZKjiSEs&amp;t=383s) | [![Cristoph shout-out](screenshots/rEf0ZKjiSEs-383-bookmark.jpg)](https://www.youtube.com/watch?v=rEf0ZKjiSEs&amp;t=383s) |
 | Sam Tupper | #770 ? FINALLY a Commander Product for Everyone | Oct 27, 2026 | [11:13](https://www.youtube.com/watch?v=R2jd4lchiMw&amp;t=673s) | [![Sam Tupper shout-out](screenshots/R2jd4lchiMw-673-bookmark.jpg)](https://www.youtube.com/watch?v=R2jd4lchiMw&amp;t=673s) |
 | Steve Lock | #769 ? The Best Card from EVERY Commander Precon Ever | Oct 21, 2026 | [8:43](https://www.youtube.com/watch?v=_psv_eV3JIE&amp;t=523s) | [![Steve Lock shout-out](screenshots/_psv_eV3JIE-523-manual.jpg)](https://www.youtube.com/watch?v=_psv_eV3JIE&amp;t=523s) |
